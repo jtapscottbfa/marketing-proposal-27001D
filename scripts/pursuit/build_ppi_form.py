@@ -203,6 +203,21 @@ PPIS: list[tuple[str, str, str, str]] = [
      "Paragraph 1.27.4 requires a full CO2 discharge test at the site per NFPA 12. Please confirm a full "
      "discharge test is required for each of the two units, and whether the Government will accept a "
      "factory discharge test or a room-integrity test in lieu of a site discharge test."),
+    # Added 30 Nov 2026 from S. Barnhill (GER, geotechnical sub), 24 Nov: "Do we have any
+    # information about the loads for this project?"
+    ("23; 32; P4-8; P6-1",
+     "Part 3; Part 4; Part 6",
+     "1.12.15; 1.18.1.1.1; G10; Attachments",
+     "The GTG Parameter Schedule (1.12.15) lists an approximate generator system weight of 32,000 lb but "
+     "no total weight for the trailer-mounted unit. Paragraph 1.18.1.1.1 requires a concrete pad that "
+     "supports the generator with a full tank of fuel (eight 550-gallon tanks per unit, about 31,000 lb of "
+     "No. 2 fuel oil), and Part 4 requires the Designer of Record's geotechnical engineer to evaluate the "
+     "pad and pavement. Please provide the foundation and pavement load basis at each substation: the "
+     "total operating weight of the trailer-mounted GTG with full fuel, and the axle, landing-gear and "
+     "leveling/jacking-leg reactions the pad must support. Alternatively, confirm these loads are to be "
+     "taken from the selected manufacturer's data after award. Part 6 lists soil boring logs and "
+     "geotechnical reports as typical attachments, but none are included. Please also provide any "
+     "existing boring logs or geotechnical reports for Substations #1 and #6."),
 ]
 
 CHARS_PER_LINE = 52   # col F (40.7 wide) at Calibri 8
