@@ -218,6 +218,41 @@ PPIS: list[tuple[str, str, str, str]] = [
      "taken from the selected manufacturer's data after award. Part 6 lists soil boring logs and "
      "geotechnical reports as typical attachments, but none are included. Please also provide any "
      "existing boring logs or geotechnical reports for Substations #1 and #6."),
+    # Added 1 Dec 2026 from K. Trippe (John E. Kelly & Sons, Encon's electrical contractor), 16 Nov,
+    # forwarded by T. Colvin (Encon). Diesel alternative also requested by M. Jackson (Encon).
+    ("Sol. 1; P3-1, 24, 32, 58, 67",
+     "Sol.; Part 3",
+     "Desc.; 1.0; 1.12.15; 1.18.1.1.1; 1.22.10; 1.25.3.1",
+     "The RFP requires two 3,400 kWe, 4,160 V trailer-mounted gas turbine generators. Several "
+     "requirements use reciprocating-engine language: the DEF system and 'Tier IV compliant' rating "
+     "(Solicitation; 1.0; 1.12.15), J1939 engine communication (1.22.10; 1.25.3.1), and the 'diesel "
+     "generator fuel tank' and NFPA 110 requirements (1.18.1.1.1). Will the Government accept a "
+     "trailer-mounted diesel engine-generator package in lieu of a gas turbine generator, provided it "
+     "meets the 3,400 kWe, 4,160 V, black-start, load acceptance, paralleling, mobility and trailer-size "
+     "requirements? If so, please state which turbine-specific requirements (for example Sections 1.14 "
+     "through 1.19, 1.21 and 1.34) would be waived or replaced."),
+    ("14; 67-68",
+     "Part 3",
+     "1.6.15.12; 1.25; 1.26",
+     "Section 1.25 requires reprogramming the existing DEIF AGC 200 at Substation #1, a new DEIF AGC 200 "
+     "at Substation #6, and dedicated ALC-4 controllers wired to the main, feeder and GTG breakers. "
+     "Please provide: (a) the software version and current program files of the existing Substation #1 "
+     "AGC 200, how access will be provided, and the original integrator; (b) confirmation that 'DEIF AGC "
+     "200 or Equal' (1.6.15.12) also applies to the new Substation #6 controller; (c) the manufacturer "
+     "and model of the 'ALC-4' controller; (d) the number of main and feeder breakers to be controlled "
+     "at each substation, with their existing protective relay make/model, communication protocol and "
+     "trip/close control voltage; and (e) whether the Government's load-shed priority list will be "
+     "provided before design starts."),
+    ("P5 (01 35 26)-17; P6",
+     "Part 5; Part 6",
+     "01 35 26 3.2; E-103 to E-106",
+     "The Designer of Record must design the generator interconnection, protective relaying and "
+     "automation into the existing 4.16 kV switchgear at Substations #1 and #6. Please provide the "
+     "existing one-line diagrams, switchgear control schematics and wiring diagrams, protective relay "
+     "settings, and the most recent short-circuit, protective device coordination and arc-flash study "
+     "for each substation. Please also state the maximum allowable outage duration and available outage "
+     "windows at each substation, whether both substations may be out of service at the same time, and "
+     "whether temporary power is required for downstream loads during cutover."),
 ]
 
 CHARS_PER_LINE = 52   # col F (40.7 wide) at Calibri 8
